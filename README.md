@@ -6,6 +6,12 @@
   <img src="https://img.shields.io/badge/Next.js-TypeScript-000000?style=for-the-badge&logo=nextdotjs&logoColor=white" alt="" /> <img src="https://img.shields.io/badge/Tailwind-CSS-06B6D4?style=for-the-badge&logo=tailwindcss&logoColor=white" alt="" /> <img src="https://img.shields.io/badge/CMS-PagesCMS-3b82f6?style=for-the-badge" alt="" />
 </p>
 
+<p align="center">
+  <a href="https://noveaq-website.vercel.app">
+    <img src=".github/launch-button.svg" alt="Visit NovelAquatech Website" />
+  </a>
+</p>
+
 ## Overview
 
 Modern, responsive marketing website for NovelAquatech's IoT solutions, built with Next.js, TypeScript, Tailwind CSS, and PagesCMS content management.
