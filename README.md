@@ -1,4 +1,11 @@
-# NovelAquatech Website
+<p align="center">
+  <img src=".github/banner.svg" alt="NOVEL AQUATECH WEB" width="100%" />
+</p>
+
+<p align="center">
+  <img src="https://img.shields.io/badge/Next.js-TypeScript-000000?style=for-the-badge&logo=nextdotjs&logoColor=white" alt="" /> <img src="https://img.shields.io/badge/Tailwind-CSS-06B6D4?style=for-the-badge&logo=tailwindcss&logoColor=white" alt="" /> <img src="https://img.shields.io/badge/CMS-PagesCMS-3b82f6?style=for-the-badge" alt="" />
+</p>
+
 
 A modern, responsive website for NovelAquatech's IoT solutions built with Next.js and managed through PagesCMS for easy content updates.
 
