@@ -6,8 +6,33 @@
   <img src="https://img.shields.io/badge/Next.js-TypeScript-000000?style=for-the-badge&logo=nextdotjs&logoColor=white" alt="" /> <img src="https://img.shields.io/badge/Tailwind-CSS-06B6D4?style=for-the-badge&logo=tailwindcss&logoColor=white" alt="" /> <img src="https://img.shields.io/badge/CMS-PagesCMS-3b82f6?style=for-the-badge" alt="" />
 </p>
 
+## Overview
 
-A modern, responsive website for NovelAquatech's IoT solutions built with Next.js and managed through PagesCMS for easy content updates.
+Modern, responsive marketing website for NovelAquatech's IoT solutions, built with Next.js, TypeScript, Tailwind CSS, and PagesCMS content management.
+
+## Features
+
+- Next.js + TypeScript + Tailwind CSS storefront and IoT product showcase.
+- Content managed via PagesCMS (`.pages.yml`, `articles/`, `content/`).
+- OTP-to-portal demo handoff (`src/pages/api/verify-otp.tsx`) and automated tests.
+
+## Getting Started
+
+```bash
+npm install
+npm run dev      # Start Next.js development server
+npm run build    # Production build
+npm test         # Run tests
+```
+
+## Project Layout
+
+- `src/` — Next.js pages, components, and API routes
+- `content/` & `articles/` — PagesCMS-managed site content and articles
+- `public/` — Static media and assets
+- `tests/` & `generate-types.js` — Tests and type generator
+
+---
 
 ## Portal demo compatibility
 
